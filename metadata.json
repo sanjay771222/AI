@@ -1,0 +1,6 @@
+{
+  "name": "TN AI Student Success Mentor",
+  "description": "Comprehensive AI mentor built for Tamil Nadu students (School, Anna Univ, Placements, Competitive Exams, Hackathons & Startups) featuring 9-step pedagogical mentoring, roadmaps, resume ATS analysis, and coding coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
